@@ -9,7 +9,7 @@ The method trains a convolutional network that maps sparse observations back to 
 The report in [`paper/main.pdf`](paper/main.pdf) describes three extensions of the original paper:
 
 - **Full 4D-Var cost.** The cost is `J = J_b + J_o`, with a background term and an explicit observation-error covariance. The paper uses a simplified observation-misfit objective.
-- **Observation noise.** Every experiment adds Gaussian noise to the observations. The Lorenz-96 experiments use noise standard deviations of 0.1, 0.5, and 1.0 in the single-window sweep and 0.0 and 0.5 in the cycling experiments.
+- **Observation noise.** The Lorenz-96 experiments add Gaussian noise to the observations, with standard deviations of 0.1, 0.5, and 1.0 in the single-window sweep and 0.0 and 0.5 in the cycling experiments. The reported Kolmogorov flow experiments use noise-free observations.
 - **Sliding-window (cycling) 4D-Var.** The solver runs over successive windows, and the propagated previous analysis serves as the background for the next window.
 
 The repository also contains an assimilation-window sweep with gradient diagnostics (`notebooks/PyTorch_InvObs_DA_WindowSweep_Corrected.ipynb`) and a comparison of a fixed-step RK4 integrator with an adaptive one.
