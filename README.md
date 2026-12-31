@@ -8,7 +8,7 @@ This fork is a PyTorch port of their JAX code. A five-person team built it for t
 
 ![Analysis error on Lorenz-96 for four methods at three noise levels](paper/figures/L96_PaperFaithful__cell28__out00.png)
 
-On the Lorenz-96 test system, with 10 of 40 points observed, starting from the network and using the two-stage ("hybrid") search gave the lowest mean error at all three noise levels. It is the last bar in each panel, and lower is better. Bars labeled "invobs" start from the network, and bars labeled "paper" start from the average state. The margin over the same search without the network is small: a tie at noise 0.1, then 1.168 against 1.223 and 1.676 against 1.846. Error bars show one standard deviation over 16 trajectories, and they overlap.
+On the Lorenz-96 test system, with 10 of 40 points observed, starting from the network and using the two-stage ("hybrid") search gave the lowest mean error at all three noise levels. It is the last bar in each panel, and lower is better. Bars labeled "invobs" start from the network, and bars labeled "paper" start from the average state. At noise 0.5, the search that never uses the network ("paper + obs") had an error of 2.393, against 1.168. Most of that gain comes from the hybrid search, whose first stage fits the network's guess wherever it starts. Starting from the network as well adds little: a tie at noise 0.1, then 1.168 against 1.223 and 1.676 against 1.846. Error bars show one standard deviation over 16 trajectories, and they overlap.
 
 ## Start here
 
